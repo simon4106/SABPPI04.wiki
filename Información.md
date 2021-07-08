@@ -1,5 +1,3 @@
-Welcome to the CUADRANTE1 wiki!
-Colocar 
 * Título del proyecto● 
 * Diagrama de Espina de Pescado● 
 * Declaración de la situación del problema● 
